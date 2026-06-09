@@ -31,6 +31,7 @@ public class Student
         ? value
         : throw new ArgumentException("Name cannot be empty or whitespace.", nameof(value));
     }
+    
     public int Age
     {
         get;
